@@ -88,7 +88,7 @@ export default function LandingPage() {
               title: "Custom Solutions",              description: "We provide tailored transformer designs to meet unique application requirements and specifications."
             }
           ]}
-          imageSrc="http://img.b2bpic.net/free-vector/set-four-vintage-quality-badges_23-2147551086.jpg"
+          imageSrc="http://img.b2bpic.net/free-vector/set-four-vintage-quality-badges_23-2147551086.jpg?_wi=1"
           imageAlt="Quality assurance certification mark"
           mediaAnimation="slide-up"
           textboxLayout="split"
@@ -142,7 +142,7 @@ export default function LandingPage() {
           features={[
             {
               id: 1,
-              tag: "Quality",              title: "Certified Premium Materials",              subtitle: "ISO 9001 Certified Manufacturing",              description: "All components sourced from certified suppliers. Every unit tested to international standards ensuring superior performance and longevity.",              imageSrc: "http://img.b2bpic.net/free-vector/set-four-vintage-quality-badges_23-2147551086.jpg",              imageAlt: "Quality certification badge"
+              tag: "Quality",              title: "Certified Premium Materials",              subtitle: "ISO 9001 Certified Manufacturing",              description: "All components sourced from certified suppliers. Every unit tested to international standards ensuring superior performance and longevity.",              imageSrc: "http://img.b2bpic.net/free-vector/set-four-vintage-quality-badges_23-2147551086.jpg?_wi=2",              imageAlt: "Quality certification badge"
             },
             {
               id: 2,
